@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{step1.title}">Bước 1</title>
+</head>
+<body>
+<h2 th:text="#{step1.title}">Bước 1 - Nhập địa chỉ</h2>
+
+<form th:action="@{/order/step1}" method="post">
+    <label for="address" th:text="#{label.address}">Địa chỉ giao hàng</label>
+    <input id="address" name="address" type="text" th:value="${order.address}" required>
+    <button type="submit" th:text="#{btn.next}">Tiếp tục</button>
+</form>
+</body>
+</html>
+

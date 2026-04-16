@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{home.title}">RikkeiMall</title>
+</head>
+<body>
+<h1 th:text="#{home.title}">RikkeiMall</h1>
+<p th:text="#{home.subtitle}">Sub title</p>
+
+<p>
+    <a th:href="@{/(lang='vi')}" th:text="#{lang.vi}">Tiếng Việt</a>
+    |
+    <a th:href="@{/(lang='en')}" th:text="#{lang.en}">English</a>
+</p>
+
+<p>
+    <button type="button" th:text="#{btn.buy}">Mua ngay</button>
+</p>
+
+<p>
+    <a th:href="@{/order/step1}" th:text="#{order.start}">Đặt hàng 3 bước</a>
+</p>
+</body>
+</html>
+

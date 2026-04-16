@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{step3.title}">Bước 3</title>
+</head>
+<body>
+<h2 th:text="#{step3.title}">Bước 3 - Thanh toán</h2>
+
+<p><strong th:text="#{label.address}">Địa chỉ:</strong> <span th:text="${order.address}">N/A</span></p>
+<p><strong th:text="#{label.voucher}">Voucher:</strong> <span th:text="${order.voucherCode}">N/A</span></p>
+
+<form th:action="@{/order/checkout}" method="post">
+    <label for="paymentMethod" th:text="#{label.payment}">Phương thức thanh toán</label>
+    <select id="paymentMethod" name="paymentMethod" required>
+        <option value="COD">COD</option>
+        <option value="BANKING">Banking</option>
+    </select>
+    <button type="submit" th:text="#{btn.checkout}">Thanh toán ngay</button>
+</form>
+</body>
+</html>
+
